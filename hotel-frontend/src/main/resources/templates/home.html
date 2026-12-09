@@ -13,83 +13,69 @@
 
 <body>
 
-<!-- Hero Section -->
-<section class="hero-section">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
 
-    <div class="hero-content">
+            <p class="hero-label">WELCOME TO</p>
 
-        <p class="hero-label">WELCOME TO</p>
+            <h1>Hotel Management System</h1>
 
-        <h1>Hotel Management System</h1>
+            <p class="hero-description">
+                A collaborative project built to simplify
+                hotel operations and management.
+            </p>
 
-        <p class="hero-description">
-            A collaborative project built to simplify
-            hotel operations and management.
-        </p>
+            <a href="#team-section" class="hero-button">
+                Meet Our Team
+            </a>
 
-        <a href="#team-section" class="hero-button">
-            Meet Our Team
-        </a>
-
-    </div>
-
-</section>
-
-<div class="team-grid">
-
-    <!-- Member 1 -->
-    <div class="member-card clickable">
-        <img th:src="@{/images/member1.jpg}"
-             alt="Mayuri Dashpute">
-
-        <div class="member-info">
-            <h3>Mayuri Dashpute</h3>
         </div>
-    </div>
+    </section>
 
-    <!-- Member 2 -->
-    <div class="member-card clickable">
-        <img th:src="@{/images/member2.jpg}"
-             alt="Aravind Gaje">
+    <!-- Team Section -->
+    <section class="team-section" id="team-section">
 
-        <div class="member-info">
-            <h3>Aravind Gaje</h3>
+        <div class="team-grid">
+
+            <a th:href="@{/member/mayuri}" class="member-card clickable">
+                <img th:src="@{/images/member1.jpg}" alt="Mayuri Dashpute">
+                <div class="member-info">
+                    <h3>Mayuri Dashpute</h3>
+                </div>
+            </a>
+
+            <a th:href="@{/member/aravind}" class="member-card clickable">
+                <img th:src="@{/images/member2.jpg}" alt="Aravind Gaje">
+                <div class="member-info">
+                    <h3>Aravind Gaje</h3>
+                </div>
+            </a>
+
+            <a th:href="@{/member/jeevan}" class="member-card clickable">
+                <img th:src="@{/images/member3.jpg}" alt="Jeevan Kumar">
+                <div class="member-info">
+                    <h3>Jeevan Kumar</h3>
+                </div>
+            </a>
+
+            <a th:href="@{/member/shruti}" class="member-card clickable">
+                <img th:src="@{/images/member4.jpg}" alt="Shruti Kabadi">
+                <div class="member-info">
+                    <h3>Shruti Kabadi</h3>
+                </div>
+            </a>
+
+            <a th:href="@{/member/tanvi}" class="member-card clickable">
+                <img th:src="@{/images/member5.jpg}" alt="Tanvi Bhave">
+                <div class="member-info">
+                    <h3>Tanvi Bhave</h3>
+                </div>
+            </a>
+
         </div>
-    </div>
 
-    <!-- Member 3 -->
-    <div class="member-card clickable">
-        <img th:src="@{/images/member3.jpg}"
-             alt="Jeevan Kumar">
-
-        <div class="member-info">
-            <h3>Jeevan Kumar</h3>
-        </div>
-    </div>
-
-    <!-- Member 4 -->
-    <div class="member-card clickable">
-        <img th:src="@{/images/member4.jpg}"
-             alt="Shruti Kabadi">
-
-        <div class="member-info">
-            <h3>Shruti Kabadi</h3>
-        </div>
-    </div>
-
-    <!-- Member 5 -->
-    <div class="member-card clickable">
-        <img th:src="@{/images/member5.jpg}"
-             alt="Tanvi Bhave">
-
-        <div class="member-info">
-            <h3>Tanvi Bhave</h3>
-        </div>
-    </div>
-
-</div>
-
-</section>
+    </section>
 
 </body>
 </html>
