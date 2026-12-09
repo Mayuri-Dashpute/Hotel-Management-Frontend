@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${memberName} + ' | Linked records'">Linked records</title>
+    <link rel="stylesheet" th:href="@{/css/member-table.css}">
+</head>
+<body>
+<main class="page-shell">
+    <header class="page-header">
+        <div>
+            <p class="eyebrow">HOTEL MANAGEMENT SYSTEM</p>
+            <h1>Linked Records</h1>
+            <p class="page-subtitle" th:text="${memberName}">Member</p>
+        </div>
+        <a class="button button-light" th:href="@{/member/{key}(key=${memberKey})}">Back to Records</a>
+    </header>
+    <section class="panel linked-panel">
+        <h2>Selected Record</h2>
+        <dl id="selectedRecord" class="linked-facts"></dl>
+        <a class="button button-light" th:href="@{/member/{key}/edit/{id}(key=${memberKey},id=${recordId})}">Edit Record</a>
+        <button id="deleteRecord" type="button" class="button button-light" hidden>Delete Record</button>
+        <p id="detailsStatus" role="status">Loading records…</p>
+    </section>
+    <div id="linkedRecords"></div>
+</main>
+<script th:inline="javascript">
+    window.MEMBER_KEY = /*[[${memberKey}]]*/ "tanvi";
+    window.RECORD_ID = /*[[${recordId}]]*/ 1;
+</script>
+<script th:src="@{/js/members/{file}.js(file=${memberFile})}" defer></script>
+<script th:src="@{/js/member-data.js}" defer></script>
+<script th:src="@{/js/record-details.js}" defer></script>
+</body>
+</html>

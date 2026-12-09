@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${memberName} + ' | Module pending'">Module pending</title>
+    <link rel="stylesheet" th:href="@{/css/member-table.css}">
+</head>
+<body>
+<main class="page-shell">
+    <header class="page-header">
+        <div>
+            <h1 th:text="${memberName}">Team member</h1>
+            <p class="page-subtitle">This module will be available after its member files are added.</p>
+        </div>
+        <a class="button button-light" th:href="@{/}">Back to Home</a>
+    </header>
+</main>
+</body>
+</html>
